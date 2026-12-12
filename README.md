@@ -19,6 +19,12 @@ Converting infix expressions to postfix and prefix using the stack method is a c
 - Every step explains *why* that move happened, not just what happened
 - `%` (modulo) is treated at the same precedence as `*` and `/`
 
+## Screenshots
+
+![Stepping through the postfix conversion](docs/screenshots/postfix-step-4.png)
+
+![Finished trace with the final postfix expression](docs/screenshots/postfix-complete.png)
+
 ## Files
 
 - `StackVisualizer.jsx` — the React component source
