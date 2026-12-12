@@ -30,3 +30,7 @@ Open `infix_visualizer.html` in a browser, type an expression, hit **Trace**, an
 
 ---
 *Built as a personal study tool for exam prep — not a production app, just something to make the stack rules click.*
+
+## License
+
+MIT - see [LICENSE](./LICENSE).
